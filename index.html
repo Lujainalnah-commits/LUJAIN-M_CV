@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Lujain Portfolio</title>
+  <link rel="stylesheet" href="CV.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+</head>
+<body>
+  <div id="particles-js"></div>
+  <div class="container">
+    <header>
+      <div class="header-flex">
+        <img src="profile.jpg" alt="Lujain" class="profile-img">
+        <div>
+          <h1>Lujain Mohammed Al-Nahedh</h1>
+          <p>Computer Information Systems Student | Shaqra University</p>
+        </div>
+      </div>
+    </header>
+
+    <section class="card">
+      <div class="card-header">
+        <i class="fas fa-user"></i>
+        <span>About Me</span>
+      </div>
+      <p class="about-text">
+        I am Lujain, currently in my third year studying Computer Information Systems. I am working on developing my technical skills through academic projects, focusing on Systems Analysis and Database Management to enhance my practical experience and stay up to date with the latest technologies.
+      </p>
+      <div class="google-club-badge">
+        <i class="fab fa-google"></i>
+        <div>
+          <span class="club-title">Google Developer Student Clubs (GDSC)</span>
+          <p class="team-name">Quality of Development Team Member</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <i class="fas fa-bolt"></i>
+        <span>Technical Skills</span>
+      </div>
+      <div class="skills-container">
+        <span class="skill-badge">Python</span>
+        <span class="skill-badge">SQL</span>
+        <span class="skill-badge">Database Design</span>
+        <span class="skill-badge">AI Fundamentals</span>
+        <span class="skill-badge">HTML</span>
+        <span class="skill-badge">CSS</span>
+        <span class="skill-badge">Data Analysis</span>
+      </div>
+      <div class="card-header" style="margin-top: 35px;">
+        <i class="fas fa-lightbulb"></i>
+        <span>Soft Skills</span>
+      </div>
+      <div class="skills-container">
+        <span class="skill-badge soft">Team Collaboration</span>
+        <span class="skill-badge soft">Technical Documentation</span>
+        <span class="skill-badge soft">Problem Solving</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <i class="fas fa-language"></i>
+        <span>Languages</span>
+      </div>
+      <div class="lang-dropdown">
+        <div class="lang-header highlight-btn" id="langBtn">
+          <span>Click to view languages</span>
+          <i class="fas fa-chevron-down"></i>
+        </div>
+        <ul id="langList" class="lang-list">
+          <li>Arabic (Native)</li>
+          <li>English (Professional)</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="projects-section">
+      <h2 class="section-title" style="color: #fff; margin-bottom: 25px;">Academic Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <i class="fas fa-seedling project-icon"></i>
+          <h3>Sharek</h3>
+          <p>Resource sharing platform.</p>
+          <a href="Sharek.pdf" target="_blank" class="project-btn">Click to view project</a>
+        </div>
+        <div class="project-card">
+          <i class="fas fa-spa project-icon"></i>
+          <h3>Glowly</h3>
+          <p>Spa management system.</p>
+          <a href="Glowly.pdf" target="_blank" class="project-btn">Click to view project</a>
+        </div>
+        <div class="project-card">
+          <i class="fas fa-database project-icon"></i>
+          <h3>Database</h3>
+          <p>System design.</p>
+          <a href="Database.pdf" target="_blank" class="project-btn">Click to view project</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <i class="fas fa-award"></i>
+        <span>Certifications</span>
+      </div>
+      <ul class="list-items">
+        <li><i class="fas fa-certificate"></i> Cybersecurity Roles - IBM</li>
+        <li class="cert-img"><img src="IBM_Cyber.png" alt="IBM Cyber"></li>
+        <li><i class="fas fa-certificate"></i> AI Fundamentals - SDAIA</li>
+        <li class="cert-img"><img src="SDAIA_AI.png" alt="SDAIA AI"></li>
+        <li><i class="fas fa-certificate"></i> HTML Essentials Training</li>
+        <li class="cert-img"><img src="HTML_Essentials.png" alt="HTML Essential"></li>
+        <li><i class="fas fa-certificate"></i> Data Analysis Fundamentals</li>
+        <li class="cert-img"><img src="Data_Analysis.png" alt="Data Analysis"></li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <div class="card-header">
+        <i class="fas fa-link"></i>
+        <span>Connect with Me</span>
+      </div>
+      <ul class="list-items">
+        <li><i class="fab fa-linkedin"></i> <a href="https://www.linkedin.com/in/lujain-mohammed-8571a4336" target="_blank">LinkedIn</a></li>
+        <li><i class="fas fa-envelope"></i> <a href="mailto:Alnahdljyn@gmail.com">Alnahdljyn@gmail.com</a></li>
+        <li><i class="fas fa-phone-alt"></i> <a href="tel:+966545570797">0545570797</a></li>
+      </ul>
+    </section>
+  </div>
+
+  <script>
+    particlesJS("particles-js", {
+      "particles": {
+        "number": { "value": 40, "density": { "enable": true, "value_area": 800 } },
+        "color": { "value": "#ffffff" },
+        "shape": { "type": "circle" },
+        "opacity": { "value": 0.2 },
+        "size": { "value": 2 },
+        "line_linked": { "enable": true, "distance": 150, "color": "#ffffff", "opacity": 0.1, "width": 1 },
+        "move": { "enable": true, "speed": 1 }
+      }
+    });
+
+    const langBtn = document.getElementById('langBtn');
+    const langList = document.getElementById('langList');
+    langBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      langList.classList.toggle('active');
+      langBtn.classList.toggle('is-open');
+    });
+    window.addEventListener('click', () => {
+      langList.classList.remove('active');
+      langBtn.classList.remove('is-open');
+    });
+  </script>
+</body>
+</html>
